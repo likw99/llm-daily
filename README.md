@@ -1,19 +1,19 @@
 # LLM Daily
 
-[Read the December 20 issue](docs/issue.md) · [中文版](docs/issue.zh.md) · [Launch your own edition](docs/launch.md)
+[![CI](https://github.com/likw99/llm-daily/actions/workflows/ci.yml/badge.svg)](https://github.com/likw99/llm-daily/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/likw99/llm-daily)](https://github.com/likw99/llm-daily/releases/latest)
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-I started sending LLM Daily in March 2025. As the hosted newsletter winds down at the end of 2026,
-I'm sharing the software so you can run your own brief. It collects AI news and writes a Markdown
-issue using your model key. There's no mailing list to join or subscriber data in this project.
+**Build your own AI newsletter in English, Simplified Chinese, or both.** Choose the sources,
+model and schedule. LLM Daily collects papers from arXiv, trending GitHub projects, models
+from Hugging Face and technology news. It writes a linked Markdown digest that you can
+read locally, publish as a static site with Atom feeds or deliver by email.
 
-This is a starting point for building your own edition of *LLM Daily*. You choose the sources, model and delivery schedule.
-
-It reads Reddit, arXiv, GitHub trending, Hugging Face, Product Hunt, TechCrunch,
-VentureBeat and Sequoia, then writes four sections (Business, Products, Technology,
-Research) plus Highlights, in English, Chinese or both. Each issue goes to a dated archive, a
-static website with Atom feeds, and optionally email (Kit or Buttondown), Telegram, Discord, Slack or Feishu.
+[Read a real issue](docs/issue.md) · [阅读中文版](docs/issue.zh.md) · [Run with one key](#quickstart-with-one-vercel-ai-gateway-key) · [Join Discussions](https://github.com/likw99/llm-daily/discussions)
 
 ## Try it without any keys
+
+Install [uv](https://docs.astral.sh/uv/) and Git, then run the offline demo with sample data.
 
 ```bash
 git clone https://github.com/likw99/llm-daily.git
@@ -22,8 +22,16 @@ uv sync
 uv run llm-daily --dry-run --lang both
 ```
 
-The dry run uses example data and an offline stub model. Open
-`data/dry-run/site/index.html` to see the web archive it builds.
+Open `data/dry-run/site/index.html` to explore both editions. The demo uses a simulated
+model and makes no paid calls. For current news, [connect a model](#quickstart-with-one-vercel-ai-gateway-key).
+
+### What a live issue looks like
+
+[![December 20 issue showing AI research highlights and a Chinese edition link](docs/preview.png)](docs/issue.md)
+
+I started sending LLM Daily in March 2025. As the hosted newsletter winds down at the end of
+2026, I'm sharing the Python code so you can make your own edition. If you adapt it,
+[share what you built or ask a question](https://github.com/likw99/llm-daily/discussions).
 
 ## Make it yours with a coding agent
 
